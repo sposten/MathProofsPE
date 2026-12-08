@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="380" viewBox="0 0 740 380" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .sm { font-size: 10.5px; fill: #475569; }
+      .cell { font-size: 10.5px; fill: #0f172a; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="740" height="380" fill="#ffffff" rx="8"/>
+<text x="24" y="28" class="title">The Four Variations of an Implication (P &#8658; Q)</text>
+<text x="24" y="45" class="sm">Diagonal pairs are always logically equivalent; horizontal and vertical neighbors are not.</text>
+<rect x="24" y="66" width="290" height="112" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="38" y="90" font-size="12" font-weight="700" fill="#2563eb">Original Statement</text>
+<rect x="222" y="76" width="78" height="22" rx="11" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+<text x="261" y="91" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#0f172a">P ⇒ Q</text>
+<text x="38" y="122" font-size="11.5" fill="#0f172a">If 4 | n, then n is even.</text>
+<text x="38" y="154" font-size="10.5" font-weight="700" fill="#16a34a">TRUE</text>
+<rect x="426" y="66" width="290" height="112" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="440" y="90" font-size="12" font-weight="700" fill="#d97706">Converse</text>
+<rect x="624" y="76" width="78" height="22" rx="11" fill="#ffffff" stroke="#d97706" stroke-width="1"/>
+<text x="663" y="91" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#0f172a">Q ⇒ P</text>
+<text x="440" y="122" font-size="11.5" fill="#0f172a">If n is even, then 4 | n.</text>
+<text x="440" y="154" font-size="10.5" font-weight="700" fill="#dc2626">FALSE (counterexample: n = 6)</text>
+<rect x="24" y="226" width="290" height="112" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text x="38" y="250" font-size="12" font-weight="700" fill="#d97706">Inverse</text>
+<rect x="222" y="236" width="78" height="22" rx="11" fill="#ffffff" stroke="#d97706" stroke-width="1"/>
+<text x="261" y="251" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#0f172a">¬P ⇒ ¬Q</text>
+<text x="38" y="282" font-size="11.5" fill="#0f172a">If 4 ∤ n, then n is odd.</text>
+<text x="38" y="314" font-size="10.5" font-weight="700" fill="#dc2626">FALSE (counterexample: n = 6)</text>
+<rect x="426" y="226" width="290" height="112" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="440" y="250" font-size="12" font-weight="700" fill="#2563eb">Contrapositive</text>
+<rect x="624" y="236" width="78" height="22" rx="11" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+<text x="663" y="251" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#0f172a">¬Q ⇒ ¬P</text>
+<text x="440" y="282" font-size="11.5" fill="#0f172a">If n is odd, then 4 ∤ n.</text>
+<text x="440" y="314" font-size="10.5" font-weight="700" fill="#16a34a">TRUE</text>
+<line x1="316" y1="154" x2="424" y2="246" stroke="#2563eb" stroke-width="2.2" marker-start="url(#arrowBlue)" marker-end="url(#arrowBlue)"/>
+<line x1="424" y1="154" x2="316" y2="246" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5,3" marker-start="url(#arrowAmber)" marker-end="url(#arrowAmber)"/>
+<rect x="330" y="186" width="80" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="370" y="203" text-anchor="middle" font-size="10" font-weight="700" fill="#475569">Equivalent</text>
+<rect x="24" y="348" width="692" height="24" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<circle cx="40" cy="360" r="4.5" fill="#2563eb"/><text x="51" y="364" font-size="10.2" fill="#0f172a">Blue pair: (P ⇒ Q) ≡ (¬Q ⇒ ¬P) — always equal.</text>
+<circle cx="368" cy="360" r="4.5" fill="#d97706"/><text x="379" y="364" font-size="10.2" fill="#0f172a">Amber pair: (Q ⇒ P) ≡ (¬P ⇒ ¬Q) — independent.</text>
+</svg>

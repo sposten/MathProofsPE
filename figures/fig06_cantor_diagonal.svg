@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="360" viewBox="0 0 740 360" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .sm { font-size: 10.5px; fill: #475569; }
+      .cell { font-size: 10.5px; fill: #0f172a; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="740" height="360" fill="#ffffff" rx="8"/>
+<text x="24" y="28" class="title">Cantor's Diagonal Argument: Why the Real Numbers in (0, 1) Are Uncountable</text>
+<text x="24" y="45" class="sm">Assume you listed every real number in (0, 1). Build a new number x by flipping every diagonal digit.</text>
+<text x="32" y="64" font-size="10.5" font-weight="700" fill="#475569">Hypothetical complete list of reals in (0, 1):</text>
+<text x="32" y="92" class="mono" font-size="12" font-weight="700" fill="#0f172a">r₁ = 0 .</text>
+<rect x="118" y="74" width="32" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="134" y="92" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#2563eb">5</text>
+<rect x="156" y="74" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="172" y="92" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">1</text>
+<rect x="194" y="74" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="210" y="92" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">7</text>
+<rect x="232" y="74" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="248" y="92" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">2</text>
+<rect x="270" y="74" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="286" y="92" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">9</text>
+<text x="314" y="92" class="mono" font-size="12" fill="#64748b">...</text>
+<text x="32" y="126" class="mono" font-size="12" font-weight="700" fill="#0f172a">r₂ = 0 .</text>
+<rect x="118" y="108" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="134" y="126" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">8</text>
+<rect x="156" y="108" width="32" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="172" y="126" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#2563eb">3</text>
+<rect x="194" y="108" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="210" y="126" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">0</text>
+<rect x="232" y="108" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="248" y="126" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">5</text>
+<rect x="270" y="108" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="286" y="126" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">1</text>
+<text x="314" y="126" class="mono" font-size="12" fill="#64748b">...</text>
+<text x="32" y="160" class="mono" font-size="12" font-weight="700" fill="#0f172a">r₃ = 0 .</text>
+<rect x="118" y="142" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="134" y="160" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">2</text>
+<rect x="156" y="142" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="172" y="160" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">9</text>
+<rect x="194" y="142" width="32" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="210" y="160" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#2563eb">5</text>
+<rect x="232" y="142" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="248" y="160" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">4</text>
+<rect x="270" y="142" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="286" y="160" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">8</text>
+<text x="314" y="160" class="mono" font-size="12" fill="#64748b">...</text>
+<text x="32" y="194" class="mono" font-size="12" font-weight="700" fill="#0f172a">r₄ = 0 .</text>
+<rect x="118" y="176" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="134" y="194" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">6</text>
+<rect x="156" y="176" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="172" y="194" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">0</text>
+<rect x="194" y="176" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="210" y="194" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">1</text>
+<rect x="232" y="176" width="32" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="248" y="194" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#2563eb">7</text>
+<rect x="270" y="176" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="286" y="194" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">3</text>
+<text x="314" y="194" class="mono" font-size="12" fill="#64748b">...</text>
+<text x="32" y="228" class="mono" font-size="12" font-weight="700" fill="#0f172a">r₅ = 0 .</text>
+<rect x="118" y="210" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="134" y="228" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">1</text>
+<rect x="156" y="210" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="172" y="228" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">6</text>
+<rect x="194" y="210" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="210" y="228" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">4</text>
+<rect x="232" y="210" width="32" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="248" y="228" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">8</text>
+<rect x="270" y="210" width="32" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="286" y="228" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#2563eb">5</text>
+<text x="314" y="228" class="mono" font-size="12" fill="#64748b">...</text>
+<line x1="134" y1="246" x2="134" y2="274" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrowRed)"/>
+<line x1="172" y1="246" x2="172" y2="274" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrowRed)"/>
+<line x1="210" y1="246" x2="210" y2="274" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrowRed)"/>
+<line x1="248" y1="246" x2="248" y2="274" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrowRed)"/>
+<line x1="286" y1="246" x2="286" y2="274" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arrowRed)"/>
+<rect x="24" y="278" width="330" height="44" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+<text x="32" y="305" class="mono" font-size="12.5" font-weight="700" fill="#dc2626">x  = 0 .</text>
+<rect x="118" y="287" width="32" height="26" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<text x="134" y="305" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#dc2626">4</text>
+<rect x="156" y="287" width="32" height="26" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<text x="172" y="305" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#dc2626">5</text>
+<rect x="194" y="287" width="32" height="26" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<text x="210" y="305" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#dc2626">4</text>
+<rect x="232" y="287" width="32" height="26" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<text x="248" y="305" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#dc2626">5</text>
+<rect x="270" y="287" width="32" height="26" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.8"/>
+<text x="286" y="305" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#dc2626">4</text>
+<text x="314" y="305" class="mono" font-size="12" fill="#dc2626">...</text>
+<rect x="382" y="70" width="334" height="256" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="398" y="96" font-size="12" font-weight="700" fill="#0f172a">The Diagonal Flip Rule</text>
+<rect x="398" y="108" width="302" height="48" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/><text x="410" y="128" class="mono" font-size="10.5" fill="#0f172a">If digit n of r_n is 5, set d_n = 4.</text><text x="410" y="146" class="mono" font-size="10.5" fill="#0f172a">Otherwise, set d_n = 5.</text>
+<text x="398" y="180" font-size="10.2" font-weight="700" fill="#0f172a">1. x is in (0, 1):</text><text x="504" y="180" font-size="10.2" fill="#475569">Every digit is 4 or 5, so 0 &lt; x &lt; 1.</text>
+<text x="398" y="198" font-size="10.2" font-weight="700" fill="#0f172a">2. No 0.999... trap:</text><text x="504" y="198" font-size="10.2" fill="#475569">Avoiding 0 and 9 makes x's decimal</text>
+<text x="504" y="213" font-size="10.2" fill="#475569">expansion completely unique.</text>
+<text x="398" y="233" font-size="10.2" font-weight="700" fill="#0f172a">3. x is missing:</text><text x="504" y="233" font-size="10.2" fill="#475569">x differs from r_1 in place 1, r_2 in</text>
+<text x="504" y="248" font-size="10.2" fill="#475569">place 2, ..., and r_n in place n.</text>
+<text x="398" y="268" font-size="10.2" font-weight="700" fill="#0f172a">4. Contradiction:</text><text x="504" y="268" font-size="10.2" fill="#475569">No countable list can ever hold all</text>
+<text x="504" y="283" font-size="10.2" fill="#475569">real numbers in (0, 1).</text>
+</svg>

@@ -1043,7 +1043,7 @@ On **November 20, 2026**, mathematician **Levent Alpöge** released an AI-assist
 Yet the ensuing discussion highlights a timeless lesson about proofs:
 
 - **Machine verification guarantees logical soundness** (the theorem truly follows from the formalized definitions and axioms), while human mathematicians must still audit **definition fidelity** (confirming the Lean definitions accurately capture classical RH/GRH) and build **human mathematical understanding** of *why* the argument works.
-- Under the **Clay Mathematics Institute's** Millennium Prize rules, any solution requires refereed publication and a two-year community review; as of December 2026, that review is ongoing and the **\$1 million** prize has **not** been awarded.
+- Under the **Clay Mathematics Institute's** Millennium Prize rules, any solution must first appear in a refereed journal, and the two-year waiting period for general acceptance starts only after that; as of December 2026, community scrutiny is ongoing and the **\$1 million** prize has **not** been awarded.
 
 Proof literacy matters *more*, not less, in an AI-assisted era: tools amplify you, but humans still own specifications, definitions, and insight.
 
